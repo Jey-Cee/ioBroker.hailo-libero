@@ -110,6 +110,12 @@ Use this adapter at your own risk. The author takes no responsibility for any da
 	Placeholder for the next version (at the beginning of the line):
 	### **WORK IN PROGRESS**
 -->
+### **WORK IN PROGRESS**
+* Fixed remaining repository checker findings (#13)
+* Fixed type check errors and added guards for an uninitialized device client
+* CI now also runs on pushes to the master branch
+* Updated dependencies
+
 ### 1.0.5 (2026-06-03)
 * Bump axios from 1.14.0 to 1.15.2
 * Bump typescript from 6.0.2 to 6.0.3

@@ -125,7 +125,8 @@
       "jey-cee <iobroker@all-smart.net>"
     ],
     "keywords": [
-      "Hailo Libero 3.0"
+      "Hailo Libero 3.0",
+      "ioBroker"
     ],
     "licenseInformation": {
       "type": "free",
@@ -135,7 +136,7 @@
     "icon": "hailo-libero.png",
     "enabled": true,
     "extIcon": "https://raw.githubusercontent.com/Jey-Cee/ioBroker.hailo-libero/refs/heads/master/admin/hailo-libero.png",
-    "readme": "https://github.com/jey-cee/ioBroker.hailo-libero/blob/main/README.md",
+    "readme": "https://github.com/Jey-Cee/ioBroker.hailo-libero/blob/master/README.md",
     "loglevel": "info",
     "tier": 3,
     "mode": "daemon",
