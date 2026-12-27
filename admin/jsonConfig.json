@@ -74,7 +74,12 @@
 			"variant": "contained",
 			"openUrl": false,
 			"window": "_self",
-			"newLine": true
+			"newLine": true,
+			"xs": 12,
+			"sm": 8,
+			"md": 7,
+			"lg": 6,
+			"xl": 5
 		}
 	}
 }

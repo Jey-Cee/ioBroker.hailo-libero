@@ -240,6 +240,9 @@ class HailoLibero extends utils.Adapter {
 	 * Connect to the Hailo Libero device
 	 */
 	async connectToDevice() {
+		if (!this.client) {
+			return;
+		}
 		try {
 			this.log.info('Connecting to Hailo Libero device...');
 
@@ -281,6 +284,9 @@ class HailoLibero extends utils.Adapter {
 	 * Update device information
 	 */
 	async updateDeviceInfo() {
+		if (!this.client) {
+			return;
+		}
 		try {
 			const deviceInfo = await this.client.getDeviceInfo();
 			if (deviceInfo) {
@@ -302,6 +308,9 @@ class HailoLibero extends utils.Adapter {
 	 * Update device status
 	 */
 	async updateDeviceStatus() {
+		if (!this.client) {
+			return;
+		}
 		try {
 			const settings = await this.client.readSettings();
 			if (settings) {
@@ -407,6 +416,10 @@ class HailoLibero extends utils.Adapter {
 		try {
 			switch (stateName) {
 				case 'control.open':
+					if (!this.client) {
+						this.log.error('Client is not initialized');
+						return;
+					}
 					if (state.val) {
 						this.log.debug('Opening bin lid...');
 						const success = await this.client.openLid();
